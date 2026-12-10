@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>STUDENT REGISTRATION FORM</title>
+<style>
+body{font-family:Arial,sans-serif;}
+h2{text-align:center;color:#5a4fc0;text-decoration:underline;}
+.form-box{ background-color:#6a5acd; color:white;width: 650px; margin; auto; padding:20px}
+table{ color; white; width:100%:}
+td{ padding:6px; font-size:13px;}
+input[type="text"], input[type="email"], textara,select{padding :3px;}
+textarea{width:250px; height:70px;}
+.hint{font-size:12px;}
+.center{text-align:center;}
+</style>
+</head>
+<body>
+<h2>STUDENT REGISTRATION FORM</h2>
+
+<div class="form-box">
+<form>
+<table>
+
+<tr><td>FIRST NAME</td><td><input type="text" maxlength="30"> <span class="hint">(max30 character a-z and A-Z)</span></td></tr>
+<tr><td>LAST NAME</td><td><input type="text" maxlength="30"> <span class="hint">(max30 character a-z and A-Z)</span></td></tr>
+<tr><td>DATE OF BIRTH</td><td>
+<select><option>Day</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+<select><option>Month</option><option>Jan</option><option>Feb</option><option>Mar</option></select>
+<select><option>Year</option><option>2000</option><option>2001</option><option>2002</option></select>
+</td></tr>
+<tr><td>EMAIL ID</td><td><input type="email"></td></tr>
+<tr><td>MOBILE NUMBER</td><td><input type="text" maxlength="10"> <span class="hint">10 digit number)</span></td></tr>
+<tr><td>GENDER</td><td> Male <input type="radio" name="gender">Female <input type="radio" name="gender"></td></tr>
+<tr><td>ADDRESS</td><td><textarea></textarea></td></tr>
+<tr><td>CITY</td><td><input type="text" maxlength"30"><span class="hint">(max30 character a-z and A-Z)</span></td></tr>
+<tr><td>PIN CODE</td><td><input type="text"maxlength"6"><span class="hint">(6 digit number)</span></td></tr>
+<tr><td>STATE</td><td><input type="text" maxlength"30"><span class="hint">(max30 character a-z and A-Z)</span></td></tr>
+<tr><td>COUNTRY</td><td><input type="text" value="India"></td></tr>
+<tr><td>HOBBIES</td><td>Drawing <input type="checkbox">Singing <input type="checkbox">Dancing <input type="checkbox">Sketching <input type="checkbox"><br>Other <input type="checkbox"><input type="text"</td></tr>
+<tr><td>QUALIFICATION</td><td>
+<table style="color:white: text-align:center;">
+<tr><td>S1.No.</td><td>Examination</td><td>Board</td><td>Percentage</td><td>Year of Passing</td></tr>
+<tr><td>1</td><td>Class X</td><td><input type="text" size="12"></td><td><input type="text" size="12"</td><td><input type="text" size="12"</td><td>
+<tr><td>2</td><td>Class XII</td><td><input type="text" size="12"></td><td><input type="text" size="12"</td><td><input type="text" size="12"</td><td>
+<tr><td>3</td><td>Graduation</td><td><input type="text" size="12"></td><td><input type="text" size="12"</td><td><input type="text" size="12"</td><td>
+<tr><td>4</td><td>Masters</td><td><input type="text" size="12"></td><td><input type="text" size="12"</td><td><input type="text" size="12"</td><td>
+<tr><td></td><td></td><td>(10 char max)</td><td>(upto 2 decimal)</td><td></td></tr>
+</table>
+<tr><td>COURSE<br>APPLIED FOR</td><td>BCA <input type="radio"name="course">B.Com<input type="radio"name="course">B.Sc<input type="radio"name="course">B.A<input type="radio"name="course"></td></tr>
+</table>
+<div class="center"><br>
+<input type="submit" value="submit"> <input type="reset" value="reset">
+</div>
+</form>
+</div>
+</body>
+<html>
